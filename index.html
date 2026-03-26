@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Just Minutes – Privacy Policy</title>
+  <style>
+    :root {
+      --bg-top: #F3FBFE;
+      --bg-bottom: #DFF2F9;
+      --card-bg: rgba(255, 255, 255, 0.82);
+      --card-border: rgba(125, 211, 220, 0.28);
+      --text-main: #2F4450;
+      --text-muted: #5B7481;
+      --heading: #24404A;
+      --primary: #7DD3DC;
+      --primary-strong: #3DBBCF;
+      --accent-soft: #5DC1CF;
+      --ring-outer: #C7E8F3;
+      --ring-inner: #D3EDFA;
+      --white: #FFFFFF;
+      --shadow: 0 20px 50px rgba(61, 187, 207, 0.12);
+      --radius-xl: 28px;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-main);
+      background:
+        radial-gradient(circle at top left, var(--ring-inner) 0%, transparent 35%),
+        radial-gradient(circle at top right, var(--ring-outer) 0%, transparent 30%),
+        linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      line-height: 1.7;
+      padding: 24px;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 56px 24px 36px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.7);
+      border: 1px solid rgba(125, 211, 220, 0.25);
+      color: var(--primary-strong);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 18px;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.1;
+      color: var(--heading);
+      letter-spacing: -0.03em;
+    }
+
+    .subtitle {
+      max-width: 640px;
+      margin: 16px auto 0;
+      font-size: 17px;
+      color: var(--text-muted);
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      overflow: hidden;
+    }
+
+    .content {
+      padding: 36px;
+    }
+
+    .section {
+      padding: 8px 0 28px;
+      border-bottom: 1px solid rgba(125, 211, 220, 0.16);
+    }
+
+    .section:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    h2 {
+      font-size: 22px;
+      margin: 0 0 14px;
+      color: var(--heading);
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 12px 0 0 0;
+      padding-left: 22px;
+    }
+
+    li {
+      margin: 8px 0;
+      color: var(--text-main);
+    }
+
+    .meta {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      margin-bottom: 28px;
+    }
+
+    .meta-box {
+      background: rgba(255,255,255,0.7);
+      border: 1px solid rgba(125, 211, 220, 0.2);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-soft);
+      margin-bottom: 6px;
+    }
+
+    .meta-value {
+      font-size: 15px;
+      color: var(--heading);
+      font-weight: 600;
+    }
+
+    .highlight {
+      background: linear-gradient(135deg, rgba(125, 211, 220, 0.12), rgba(255,255,255,0.75));
+      border: 1px solid rgba(125, 211, 220, 0.22);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      margin-top: 16px;
+    }
+
+    a {
+      color: var(--primary-strong);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 24px;
+      padding: 20px;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 720px) {
+      body {
+        padding: 14px;
+      }
+
+      .hero {
+        padding: 36px 12px 24px;
+      }
+
+      .content {
+        padding: 22px;
+      }
+
+      h2 {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="badge">Just Minutes</div>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">
+        Your privacy matters. This Privacy Policy explains what data Just Minutes collects,
+        how it is used, and how your information is handled.
+      </p>
+    </header>
+
+    <main class="card">
+      <div class="content">
+        <div class="meta">
+          <div class="meta-box">
+            <span class="meta-label">App</span>
+            <div class="meta-value">Just Minutes</div>
+          </div>
+          <div class="meta-box">
+            <span class="meta-label">Developer</span>
+            <div class="meta-value">MiddledreamStudio</div>
+          </div>
+          <div class="meta-box">
+            <span class="meta-label">Last updated</span>
+            <div class="meta-value">March 26, 2026</div>
+          </div>
+        </div>
+
+        <section class="section">
+          <h2>1. Overview</h2>
+          <p>
+            Just Minutes is a productivity and self-improvement app designed to help users
+            complete short activities, track saved time, and build better daily habits.
+          </p>
+          <p>
+            The app is designed with a privacy-friendly approach. Most user data stays on the device,
+            and the app does not require account creation.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>2. Information We Collect</h2>
+          <p>Just Minutes does not collect personally identifiable information such as:</p>
+          <ul>
+            <li>Name</li>
+            <li>Email address</li>
+            <li>Phone number</li>
+            <li>Home address</li>
+            <li>Precise location</li>
+            <li>Account credentials</li>
+          </ul>
+
+          <div class="highlight">
+            The app does not require sign-up or account registration.
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>3. Local Data Stored on Your Device</h2>
+          <p>
+            Just Minutes stores your app data locally on your device. This may include:
+          </p>
+          <ul>
+            <li>Saved minutes</li>
+            <li>Completed activities</li>
+            <li>Progress history</li>
+            <li>Daily goals or selected mode</li>
+            <li>App preferences and settings</li>
+          </ul>
+          <p>
+            This information is not stored on the developer’s servers and remains on your device
+            unless you delete the app or clear its data.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>4. Analytics and Usage Data</h2>
+          <p>
+            Just Minutes may use analytics tools to collect anonymous usage information in order to
+            improve app quality, usability, and performance.
+          </p>
+          <p>This may include:</p>
+          <ul>
+            <li>App installs</li>
+            <li>Screen views</li>
+            <li>Feature usage</li>
+            <li>App version</li>
+            <li>Device type</li>
+            <li>Crash or stability information</li>
+          </ul>
+          <p>
+            This data is aggregated or anonymous and is not used to directly identify you.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>5. Third-Party Services</h2>
+          <p>
+            Just Minutes uses trusted third-party services that may process anonymous technical or
+            usage-related information.
+          </p>
+          <p><strong>Firebase Analytics</strong> may be used to understand how the app is used and how it performs.</p>
+          <p>
+            More information about Firebase privacy practices is available here:
+            <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">
+              firebase.google.com/support/privacy
+            </a>
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>6. Data Sharing</h2>
+          <p>
+            Just Minutes does not sell, rent, or trade personal information.
+          </p>
+          <p>
+            Since the app does not collect personal identity data or use user accounts, no personal user profile
+            is shared with third parties.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>7. Data Retention</h2>
+          <p>
+            Data stored locally on your device remains there until you remove it.
+          </p>
+          <p>
+            You can delete your stored app data at any time by:
+          </p>
+          <ul>
+            <li>Uninstalling the app</li>
+            <li>Clearing app storage in your device settings</li>
+            <li>Using an in-app reset option, if available</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>8. Children’s Privacy</h2>
+          <p>
+            Just Minutes is not directed specifically to children under 13, and the app does not knowingly
+            collect personal information from children.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>9. Security</h2>
+          <p>
+            Reasonable measures are taken to keep the app secure and privacy-friendly. However, no method
+            of electronic storage or transmission can guarantee absolute security.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>10. Changes to This Policy</h2>
+          <p>
+            This Privacy Policy may be updated from time to time. Any updates will be reflected on this page
+            with a revised “Last updated” date.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>11. Contact</h2>
+          <p>
+            If you have questions about this Privacy Policy, you can contact the developer through the
+            contact details provided on the Google Play listing.
+          </p>
+          <p>
+            <strong>Developer:</strong> MiddledreamStudio<br />
+            <strong>App:</strong> Just Minutes
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <div class="footer">
+      © 2026 MiddledreamStudio — Just Minutes
+    </div>
+  </div>
+</body>
+</html>
